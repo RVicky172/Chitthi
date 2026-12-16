@@ -84,7 +84,7 @@
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.71.2",
     "typescript-native": "npm:typescript@~7.0.2",
-    "vite": "^8.3.4",
+    "vite": "^8.4.4",
     "vitest": "^5.0.5"
   },
   "types": "dist-lib/types/index.d.ts",
